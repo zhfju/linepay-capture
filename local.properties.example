@@ -1,0 +1,11 @@
+# 複製本檔為 local.properties，並填入你的 SDK 路徑與簽章憑證資訊
+# local.properties 已被 .gitignore 忽略，請勿提交至版控
+
+# Android SDK 路徑（選填，若已設定 ANDROID_HOME 環境變數則可省略）
+# sdk.dir=C:\\Users\\YOUR_USER\\AppData\\Local\\Android\\Sdk
+
+# Release 簽章設定（若未填寫，Release 建置將自動回退為 debug 簽章）
+SIGNING_STORE_FILE=
+SIGNING_STORE_PASSWORD=
+SIGNING_KEY_ALIAS=
+SIGNING_KEY_PASSWORD=

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- TODO: 請將 YOUR_APP_NAME 替換為你自己的 App 顯示名稱 -->
+    <string name="app_name">YOUR_APP_NAME</string>
+</resources>

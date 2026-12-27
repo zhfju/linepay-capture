@@ -1,0 +1,19 @@
+# Signing & local environment
+local.properties
+*.keystore
+*.jks
+
+# Gradle & Android build outputs
+.gradle/
+build/
+app/build/
+captures/
+*.apk
+*.aab
+
+# IDE & local tools
+.idea/
+*.iml
+.codegraph/
+.DS_Store
+Thumbs.db
