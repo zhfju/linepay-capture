@@ -2,7 +2,7 @@
 
 這是一個 **零外部 Runtime 依賴、完全離線（不申請 `INTERNET` 權限）** 的純原生 Kotlin / Android 模板專案，透過系統 `NotificationListenerService` 監聽 **LINE Pay 付款與取消／退款通知**，並在本機以 JSONL 格式儲存、去重、統計淨支出、搜尋與匯出。
 
-本專案已完全去識別化：不含任何個人資料、不含圖示（`mipmap-*`）、不含簽章金鑰、且所有 App 名稱／套件名稱／版本號皆已改為標準佔位值，可直接作為 GitHub 開源起始模板。
+本專案已完全去識別化
 
 ---
 
