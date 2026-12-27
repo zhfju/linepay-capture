@@ -48,7 +48,6 @@
 | 5. 版本號 | `app/build.gradle.kts` | `versionCode = 1`、`versionName = "1.0.0"` | 依你的發行計畫設定初始版號與後續遞增 |
 | 6. App 圖示 | `app/src/main/res/mipmap-*` 與 `app/src/main/AndroidManifest.xml` | **已全部移除（無圖示）** | 自行準備 `ic_launcher.png` / `ic_launcher_round.png`（或 Adaptive Icon）放入 `res/mipmap-*`，並在 `AndroidManifest.xml` 的 `<application>` 補回 `android:icon="@mipmap/ic_launcher"` 與 `android:roundIcon="@mipmap/ic_launcher_round"` |
 | 7. Release 簽章憑證 | `local.properties`（參考 `local.properties.example`） | 未配置（自動回退 debug 簽章） | 複製 `local.properties.example` 為 `local.properties` 並填入你的 keystore 路徑、別名與密碼 |
-| 8. 授權著作權人 | `LICENSE` | `YOUR_NAME` | 替換為你的名稱或組織 |
 
 ### 產生 Release Keystore 範例指令
 
@@ -135,4 +134,4 @@ chmod +x gradlew
 
 ## 6. 授權
 
-本專案採 MIT License，請先將 `LICENSE` 內的 `YOUR_NAME` 替換為你的名稱。
+本專案採 [MIT License](LICENSE) 授權（Copyright (c) 2026 zhfju）。
