@@ -6,6 +6,25 @@
 
 ---
 
+## App 展示
+
+> 以下為填入自訂名稱與示範資料後的實際介面示意。
+
+<table>
+  <tr>
+    <td align="center"><strong>紀錄清單與月份篩選</strong></td>
+    <td align="center"><strong>分享與匯出抽屜</strong></td>
+    <td align="center"><strong>設定與備份還原</strong></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/records.png" alt="紀錄清單與月份篩選" width="260" /></td>
+    <td><img src="docs/screenshots/share.png" alt="分享與匯出抽屜" width="260" /></td>
+    <td><img src="docs/screenshots/settings.png" alt="設定與備份還原" width="260" /></td>
+  </tr>
+</table>
+
+---
+
 ## 1. 功能特色
 
 - **純離線隱私設計**：`AndroidManifest.xml` 刻意不申請網路權限，所有紀錄只保存在 App 內部空間（`captures.jsonl`）。
